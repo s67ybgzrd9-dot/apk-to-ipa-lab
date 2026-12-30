@@ -1,0 +1,7 @@
+[0.002s] Using G1
+[0.176s] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 19M->10M(252M) 4.580ms
+[0.176s] Safepoint "G1CollectForAllocation", Time since last: 150982319 ns, Reaching safepoint: 3926 ns, Cleanup: 43700 ns, At safepoint: 4644477 ns, Total: 4692103 ns
+[0.393s] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 21M->12M(252M) 5.087ms
+[0.393s] Safepoint "G1CollectForAllocation", Time since last: 211453923 ns, Reaching safepoint: 82410 ns, Cleanup: 75217 ns, At safepoint: 5425074 ns, Total: 5582701 ns
+[1.848s] Safepoint "Cleanup", Time since last: 1455306640 ns, Reaching safepoint: 1877 ns, Cleanup: 64014 ns, At safepoint: 6668 ns, Total: 72559 ns
+[2.849s] Safepoint "Cleanup", Time since last: 1000101548 ns, Reaching safepoint: 83386 ns, Cleanup: 25455 ns, At safepoint: 5807 ns, Total: 114648 ns

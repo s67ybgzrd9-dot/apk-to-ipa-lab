@@ -1,0 +1,119 @@
+{
+ "app": {
+  "package": "com.happymod.apk",
+  "label": "HappyMod",
+  "version": "3.4.5",
+  "version_code": "292",
+  "min_sdk": "21",
+  "target_sdk": "33",
+  "name": "HappyMod"
+ },
+ "when": "2026-12-30 13:19 UTC",
+ "run": "https://github.com/s67ybgzrd9-dot/apk-to-ipa-lab/actions/runs/52758185362",
+ "commit": "eb1626cbfd",
+ "route": "droid (Android-lite)",
+ "coverage_percent": 99.8,
+ "called_missing": [],
+ "called_missing_before_ai": null,
+ "ai_filled_called": [],
+ "reached_not_called": [
+  {
+   "member": "android.app.AppComponentFactory.instantiateActivity()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/app/Activity;",
+   "callers": [
+    "com.SecShell.SecShell.AP.instantiateActivity"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateApplication()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;)Landroid/app/Application;",
+   "callers": [
+    "com.SecShell.SecShell.AP.instantiateApplication"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateClassLoader()",
+   "desc": "(Ljava/lang/ClassLoader;Landroid/content/pm/ApplicationInfo;)Ljava/lang/ClassLoader;",
+   "callers": [
+    "com.SecShell.SecShell.AP.instantiateClassLoader"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateProvider()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;)Landroid/content/ContentProvider;",
+   "callers": [
+    "com.SecShell.SecShell.AP.instantiateProvider"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateReceiver()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/content/BroadcastReceiver;",
+   "callers": [
+    "com.SecShell.SecShell.AP.instantiateReceiver"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateService()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/app/Service;",
+   "callers": [
+    "com.SecShell.SecShell.AP.instantiateService"
+   ]
+  },
+  {
+   "member": "dalvik.system.DexFile.getName()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.SecShell.SecShell.a.a"
+   ]
+  },
+  {
+   "member": "dalvik.system.DexFile.loadDex()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;I)Ldalvik/system/DexFile;",
+   "callers": [
+    "com.SecShell.SecShell.a$c.b"
+   ]
+  }
+ ],
+ "missing_classes": [
+  "android.app.AppComponentFactory (13)",
+  "dalvik.system.DexFile (2)"
+ ],
+ "java_gaps": [],
+ "java_used_at_run_time": [],
+ "play_services": [],
+ "native_libraries": [
+  "libCSTAMP.so",
+  "libHappymodPrincess.so",
+  "libSecShell-x86.so",
+  "libSecShell.so",
+  "libglide-webp.so",
+  "libimage_processing_util_jni.so",
+  "libjlibtorrent-1.2.15.2.so"
+ ],
+ "native_translation": [],
+ "native_methods_hit": [],
+ "errors_caught": [
+  {
+   "error": "Application.attachBaseContext: java.lang.UnsatisfiedLinkError: no SecShell in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib",
+   "times": 3
+  },
+  {
+   "error": "start com.happymod.apk.hmmvp.main.LaunchActivity: java.lang.RuntimeException: can't create activity com.happymod.apk.hmmvp.main.LaunchActivity",
+   "times": 3
+  }
+ ],
+ "first_error": "Application.attachBaseContext: java.lang.UnsatisfiedLinkError: no SecShell in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib | Caused by: java.lang.ClassNotFoundException: com.happymod.apk.hmmvp.main.LaunchActivity | Caused by: java.lang.ClassNotFoundException: com.happymod.apk.hmmvp.main.LaunchActivity",
+ "hung": [],
+ "bytecode_problems": [],
+ "ai": {
+  "enabled": false,
+  "status": "off"
+ },
+ "ai_classes": [],
+ "ios": null,
+ "became_iphone_parts": [],
+ "iphone_keeps_to_apple": [],
+ "summary": "0 Android parts called but not translated; 6 errors caught; 7 native libraries; 99.8% of Android uses covered",
+ "verdict": "Stopped by: native code (SecShell) that the Linux test run can't load. Fixable: yes on iPhone where the native-code translation covers that library.",
+ "feedback": "APK2IPA missing-parts feedback v1\napp: HappyMod | package com.happymod.apk | version 3.4.5 | sdk 21-33\nconverter: eb1626cbfd | 2026-12-30 13:19 UTC | https://github.com/s67ybgzrd9-dot/apk-to-ipa-lab/actions/runs/52758185362\nsummary: 0 Android parts called but not translated; 6 errors caught; 7 native libraries; 99.8% of Android uses covered\nverdict: Stopped by: native code (SecShell) that the Linux test run can't load. Fixable: yes on iPhone where the native-code translation covers that library.\nerrors:\n  Application.attachBaseContext: java.lang.UnsatisfiedLinkError: no SecShell in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib x3\n  start com.happymod.apk.hmmvp.main.LaunchActivity: java.lang.RuntimeException: can't create activity com.happymod.apk.hmmvp.main.LaunchActivity x3\nreached-not-called:\n  android.app.AppComponentFactory.instantiateActivity()\n  android.app.AppComponentFactory.instantiateApplication()\n  android.app.AppComponentFactory.instantiateClassLoader()\n  android.app.AppComponentFactory.instantiateProvider()\n  android.app.AppComponentFactory.instantiateReceiver()\n  android.app.AppComponentFactory.instantiateService()\n  dalvik.system.DexFile.getName()\n  dalvik.system.DexFile.loadDex()\nmissing-classes:\n  android.app.AppComponentFactory (13)\n  dalvik.system.DexFile (2)\nnative:\n  libCSTAMP.so\n  libHappymodPrincess.so\n  libSecShell-x86.so\n  libSecShell.so\n  libglide-webp.so\n  libimage_processing_util_jni.so\n  libjlibtorrent-1.2.15.2.so\nend"
+}

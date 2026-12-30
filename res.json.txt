@@ -1,0 +1,14 @@
+{
+ "package": "com.happymod.apk",
+ "launcher": "com.happymod.apk.hmmvp.main.LaunchActivity",
+ "ids": 7509,
+ "layouts": 370,
+ "drawables": 845,
+ "styles": 1058,
+ "public.xml": true,
+ "notes": [
+  "app icon: @drawable/logo (drawable-xxhdpi/logo.png)",
+  "1 resources only in other folders (tablet, landscape, night...) taken from the closest fit",
+  "other languages: 99 (38 with most of the app's texts)"
+ ]
+}
